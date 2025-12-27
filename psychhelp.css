@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#hero{
+    height: 100vh;
+    width: 100%;
+    background-image: url(backgound.avif);
+}
+#nav{
+     display: flex;
+     align-items: center;
+     padding-top: 7vh;
+     padding-left: 12vh;
+}
+#nav a{
+    text-decoration: none;
+    color: rgb(80, 78, 78);
+    font-size: 3.5vh;
+    padding-right: 3vh;
+}
+
+#text{
+    display: flex;
+    justify-content: space-between;
+}
+
+#text a{
+    color: grey;
+    text-decoration: none;
+    margin-left: 6vh;
+    font-size: 2.5vh;
+}
+
+#herobody P{
+    font-size: 2.1vh;
+    padding-top: 26vh;
+    padding-left: 53vh;
+    color: rgb(118, 115, 115);
+}
+
+#herobody h4{
+    font-size: 15vh;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(78, 77, 77);
+    padding-top: 10vh;
+    padding-left: 32vh;
+
+}
+
+#herobody h2{
+     font-size: 15vh;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(78, 77, 77);
+    padding-top: 3vh;
+    padding-left: 18vh;
+
+}
+
+#footer p {
+    padding-top: 6vh;
+    font-size: 2.5vh;
+    color: rgb(97, 95, 95);
+    padding-left:24vh ;
+}
